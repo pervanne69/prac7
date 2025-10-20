@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    printf("Hello World");
+    int result;
+    int v1, v2;
+    v1 = 121;
+    v2 = 0;
+    result = v1/v2;
+    printf("v1 = %d, v2 = %d\n", v1, v2);
+    printf("Result of Divide by Zero is %d\n", result);
+    return 0;
+}
+
